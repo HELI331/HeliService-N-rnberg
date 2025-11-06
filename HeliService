@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HeliService Nürnberg VA</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin:0; padding:0; background:#f5f5f5; color:#333; }
+        header { background:#005288; color:white; padding:20px 0; text-align:center; }
+        nav { background:#00395d; padding:10px; text-align:center; }
+        nav a { color:white; margin:0 15px; text-decoration:none; font-weight:bold; }
+        section { padding:30px; max-width:1000px; margin:auto; background:white; margin-bottom:20px; border-radius:8px; box-shadow:0 2px 5px rgba(0,0,0,0.1);}
+        h1, h2 { color:#005288; }
+        ul { list-style: none; padding-left:0; }
+        li { margin-bottom:10px; }
+        footer { text-align:center; padding:20px; background:#00395d; color:white; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>HeliService Nürnberg</h1>
+    <p>Virtuelle Hubschrauber Airline – EC135 Charter & Transport</p>
+</header>
+
+<nav>
+    <a href="#missionen">Missionen</a>
+    <a href="#flotte">Flotte</a>
+    <a href="#callsigns">Callsigns</a>
+    <a href="#standorte">Standorte</a>
+    <a href="#kontakt">Kontakt</a>
+</nav>
+
+<section id="missionen">
+    <h2>Missionen</h2>
+    <ul>
+        <li><strong>V:</strong> VIP / Charter-Flüge</li>
+        <li><strong>I:</strong> Hochspannungsleitungen prüfen</li>
+        <li><strong>L:</strong> Landwirtschaftliche Felder spritzen</li>
+        <li><strong>C:</strong> Kleinere Frachten transportieren</li>
+        <li><strong>A:</strong> IFR / VFR Ausbildung</li>
+        <li><strong>T:</strong> Allgemeine Trainingsflüge</li>
+        <!-- Optional: MedEvac oder Event-Charter -->
+    </ul>
+</section>
+
+<section id="flotte">
+    <h2>Unsere Flotte</h2>
+    <ul>
+        <li>EC135 – 1 Hubschrauber pro Standort</li>
+        <li>Hauptstandort: EDDN Nürnberg</li>
+        <li>Sekundärstandorte: EDDW Bremen, EDDC Köln/Bonn</li>
+    </ul>
+</section>
+
+<section id="callsigns">
+    <h2>Callsigns & Flugnummern</h2>
+    <p>Callsign: <strong>HELIFLYER</strong></p>
+    <p>Flugnummern-Aufbau: <strong>HSN[KW][M]</strong></p>
+    <ul>
+        <li>KW = Kalenderwoche</li>
+        <li>M = Missionscode (V, I, L, C, A, T)</li>
+        <li>Beispiel: <em>HSN45V</em> = Kalenderwoche 45, VIP-Mission</li>
+    </ul>
+</section>
+
+<section id="standorte">
+    <h2>Standorte</h2>
+    <ul>
+        <li>Hauptstandort: EDDN Nürnberg</li>
+        <li>Sekundärstandort: EDDW Bremen</li>
+        <li>Sekundärstandort: EDDC Köln/Bonn</li>
+    </ul>
+</section>
+
+<section id="kontakt">
+    <h2>Kontakt</h2>
+    <p>Discord/Forum-Link hier einfügen</p>
+    <p>Email: kontakt@heliservice-nuernberg.va</p>
+</section>
+
+<footer>
+    <p>&copy; 2025 HeliService Nürnberg VA – Alle Rechte vorbehalten</p>
+</footer>
+
+</body>
+</html>
